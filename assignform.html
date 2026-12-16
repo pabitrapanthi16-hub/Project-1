@@ -1,0 +1,333 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Internship Registration</title>
+</head>
+
+<body>
+
+    <h1>STUDENT INTERNSHIP REGISTRATION</h1>
+
+    <form action="#" method="post">
+
+        <!-- PERSONAL INFORMATION -->
+        <fieldset>
+            <legend>PERSONAL INFORMATION</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                   minlength="3" maxlength="50" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+                   pattern="(98|97)[0-9]{8}"
+                   required>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age"
+                   min="16" max="60" required>
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <label for="profile">Profile Picture:</label>
+            <input type="file" id="profile" name="profile"
+                   accept=".jpg,.jpeg,.png" required>
+        </fieldset>
+
+        <br>
+
+        <!-- ACCOUNT INFORMATION -->
+        <fieldset>
+            <legend>ACCOUNT INFORMATION</legend>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username"
+                   minlength="4" maxlength="20" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   minlength="8"
+                   pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}"
+                   required>
+            <br><br>
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password"
+                   name="confirm_password" minlength="8" required>
+        </fieldset>
+
+        <br>
+
+        <!-- ADDRESS -->
+        <fieldset>
+            <legend>ADDRESS</legend>
+
+            <label for="street">Street Address:</label>
+            <input type="text" id="street" name="street_address"
+                   required>
+            <br><br>
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city" required>
+            <br><br>
+
+            <label for="province">Province:</label>
+            <select id="province" name="province" required>
+                <option value="">Select Province</option>
+                <option value="Koshi">Koshi</option>
+                <option value="Madhesh">Madhesh</option>
+                <option value="Bagmati">Bagmati</option>
+                <option value="Gandaki">Gandaki</option>
+                <option value="Lumbini">Lumbini</option>
+                <option value="Karnali">Karnali</option>
+                <option value="Sudurpashchim">Sudurpashchim</option>
+            </select>
+            <br><br>
+
+            <label for="postal">Postal Code:</label>
+            <input type="text" id="postal" name="postal_code"
+                   pattern="[0-9]{5}" required>
+            <br><br>
+
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">Select Country</option>
+                <option value="Nepal">Nepal</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+                <option value="Australia">Australia</option>
+                <option value="Canada">Canada</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- EDUCATION -->
+        <fieldset>
+            <legend>EDUCATION</legend>
+
+            <label for="qualification">Highest Qualification:</label>
+            <select id="qualification" name="qualification" required>
+                <option value="">Select Qualification</option>
+                <option value="+2">+2</option>
+                <option value="Bachelors">Bachelor's</option>
+                <option value="Masters">Master's</option>
+                <option value="Other">Other</option>
+            </select>
+            <br><br>
+
+            <label for="college">College/University:</label>
+            <input type="text" id="college" name="college"
+                   required>
+            <br><br>
+
+            <label for="graduation">Graduation Year:</label>
+            <input type="number" id="graduation" name="graduation_year"
+                   min="2000" max="2100" required>
+            <br><br>
+
+            <label for="field">Field of Study:</label>
+            <input type="text" id="field" name="field_of_study"
+                   required>
+        </fieldset>
+
+        <br>
+
+        <!-- INTERNSHIP PREFERENCES -->
+        <fieldset>
+            <legend>INTERNSHIP PREFERENCES</legend>
+
+            <label for="role">Preferred Internship Role:</label>
+            <select id="role" name="internship_role" required>
+                <option value="">Select Role</option>
+                <option value="Web Developer">Web Developer</option>
+                <option value="Java Developer">Java Developer</option>
+                <option value="Python Developer">Python Developer</option>
+                <option value="UI UX Designer">UI/UX Designer</option>
+                <option value="Data Analyst">Data Analyst</option>
+                <option value="DevOps Engineer">DevOps Engineer</option>
+            </select>
+            <br><br>
+
+            <label>Preferred Work Mode:</label>
+
+            <input type="radio" id="onsite" name="work_mode"
+                   value="On-site" required>
+            <label for="onsite">On-site</label>
+
+            <input type="radio" id="remote" name="work_mode"
+                   value="Remote">
+            <label for="remote">Remote</label>
+
+            <input type="radio" id="hybrid" name="work_mode"
+                   value="Hybrid">
+            <label for="hybrid">Hybrid</label>
+            <br><br>
+
+            <label for="duration">Expected Internship Duration:</label>
+            <select id="duration" name="duration" required>
+                <option value="">Select Duration</option>
+                <option value="1 Month">1 Month</option>
+                <option value="2 Months">2 Months</option>
+                <option value="3 Months">3 Months</option>
+                <option value="6 Months">6 Months</option>
+            </select>
+            <br><br>
+
+            <label for="start-date">Preferred Starting Date:</label>
+            <input type="date" id="start-date"
+                   name="starting_date" required>
+        </fieldset>
+
+        <br>
+
+        <!-- SKILLS -->
+        <fieldset>
+            <legend>SKILLS</legend>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="javascript"
+                   name="skills" value="JavaScript">
+            <label for="javascript">JavaScript</label>
+
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label>
+
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label>
+
+            <input type="checkbox" id="react" name="skills" value="React">
+            <label for="react">React</label>
+
+            <input type="checkbox" id="sql" name="skills" value="SQL">
+            <label for="sql">SQL</label>
+
+            <input type="checkbox" id="git" name="skills"
+                   value="Git/GitHub">
+            <label for="git">Git/GitHub</label>
+
+            <input type="checkbox" id="docker" name="skills"
+                   value="Docker">
+            <label for="docker">Docker</label>
+
+            <input type="checkbox" id="aws" name="skills" value="AWS">
+            <label for="aws">AWS</label>
+        </fieldset>
+
+        <br>
+
+        <!-- ABOUT YOURSELF -->
+        <fieldset>
+            <legend>ABOUT YOURSELF</legend>
+
+            <label for="about">
+                Tell us about yourself and why you want this internship:
+            </label>
+            <br>
+            <textarea id="about" name="about"
+                      rows="6" cols="50"
+                      maxlength="500"
+                      placeholder="Write about yourself..."
+                      required></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- PORTFOLIO & SOCIAL LINKS -->
+        <fieldset>
+            <legend>PORTFOLIO & SOCIAL LINKS</legend>
+
+            <label for="portfolio">Portfolio Website:</label>
+            <input type="url" id="portfolio" name="portfolio"
+                   placeholder="https://example.com">
+            <br><br>
+
+            <label for="github">GitHub Profile:</label>
+            <input type="url" id="github" name="github"
+                   placeholder="https://github.com/username">
+            <br><br>
+
+            <label for="linkedin">LinkedIn Profile:</label>
+            <input type="url" id="linkedin" name="linkedin"
+                   placeholder="https://linkedin.com/in/username">
+        </fieldset>
+
+        <br>
+
+        <!-- AVAILABILITY -->
+        <fieldset>
+            <legend>AVAILABILITY</legend>
+
+            <label for="interview-time">Preferred Interview Time:</label>
+            <input type="time" id="interview-time"
+                   name="interview_time" required>
+            <br><br>
+
+            <label for="contact-month">Preferred Contact Month:</label>
+            <input type="month" id="contact-month"
+                   name="contact_month" required>
+            <br><br>
+
+            <label for="internship-week">Available Internship Week:</label>
+            <input type="week" id="internship-week"
+                   name="internship_week" required>
+        </fieldset>
+
+        <br>
+
+        <!-- ADDITIONAL INFORMATION -->
+        <fieldset>
+            <legend>ADDITIONAL INFORMATION</legend>
+
+            <label for="stipend">Expected Stipend:</label>
+            <input type="range" id="stipend" name="stipend"
+                   min="5000" max="50000" step="1000"
+                   value="5000">
+            <br>
+            <small>Minimum: 5000 | Maximum: 50000 | Step: 1000</small>
+            <br><br>
+
+            <label for="color">Application Color Preference:</label>
+            <input type="color" id="color" name="color"
+                   value="#000000">
+        </fieldset>
+
+        <br>
+
+        <!-- BUTTONS -->
+        <button type="reset">RESET</button>
+        <button type="submit">SUBMIT APPLICATION</button>
+
+    </form>
+
+</body>
+</html>
