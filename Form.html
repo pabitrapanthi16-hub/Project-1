@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+        <label>FullName</label>
+        <input type="text" id="name" Name="name" placeholder="enter name" required><br/>
+        </fieldset>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="1"></textarea>
+        
+        <label for="course">Choose course</label>
+        <select id="course" name="course">
+            <option value="">Select a course</option> 
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select>
+        
+        <button onclick="submit">Submit</button>
+
+        <p>Choose your level:</p>
+
+        <input type="radio" id="beginner" name="level" value="beginner">
+        <label for="beginner">Beginner</label>
+
+        <input type="radio" id="advance" name="level" value="advance">
+        <label for="advance">Advanced</label>
+        
+        <p>select your skills:</p>
+
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label>
+
+        <form>
+            <fieldset>
+                <legends>Personal Information</legends>
+
+                <label for="fullname">Phone</label>
+                <input type="text" id="full name" name="full name">
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone">
+            </fieldset>
+        </form>
+
+        <form>
+            <label for="username">Username</label>
+            <input
+            type="text"
+            id="username"
+            name="username"
+            required
+            minlength="3"
+            maxlength="20"
+            >
+
+            <label for="age">Age</label>
+            <input
+            type="number"
+            id="age"
+            name="age"
+            min="18"
+            max="60"
+            >
+
+            <button type="submit">Register</button>
+        </fieldset>
+
+        
+        </form>
+           </form>
+    
+</body>
+</html>
